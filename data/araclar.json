@@ -1,0 +1,58 @@
+[
+  {
+    "plaka": "34 M 001",
+    "marka": "Mercedes",
+    "model": "mmm",
+    "ucret": 1550.0,
+    "foto": "C:\\Users\\meryem akbaba\\Desktop\\PythonProject\\RentACar\\data\\images\\34_M_001.jpg",
+    "durum": "müsait"
+  },
+  {
+    "plaka": "34 L 001",
+    "marka": "Mercedes",
+    "model": "mmm",
+    "ucret": 2000.0,
+    "foto": "C:\\Users\\meryem akbaba\\Desktop\\PythonProject\\RentACar\\data\\images\\34_L_001.jpg",
+    "durum": "müsait"
+  },
+  {
+    "plaka": "34 K 001",
+    "marka": "Ford",
+    "model": "lalala",
+    "ucret": 3000.0,
+    "foto": "C:\\Users\\meryem akbaba\\Desktop\\PythonProject\\RentACar\\data\\images\\34_K_001.jpg",
+    "durum": "müsait"
+  },
+  {
+    "plaka": "34 EME 001",
+    "marka": "BMW",
+    "model": "M3",
+    "ucret": 3200.0,
+    "foto": "C:\\Users\\meryem akbaba\\Desktop\\PythonProject\\RentACar\\data\\images\\34_EME_001.jpg",
+    "durum": "müsait"
+  },
+  {
+    "plaka": "34 E 001",
+    "marka": "Audi",
+    "model": "A5",
+    "ucret": 4000.0,
+    "foto": "C:\\Users\\meryem akbaba\\Desktop\\PythonProject\\RentACar\\data\\images\\34_E_001.jpg",
+    "durum": "müsait"
+  },
+  {
+    "plaka": "34 MEE 001",
+    "marka": "Volvo",
+    "model": "XC90",
+    "ucret": 3000.0,
+    "foto": "C:\\Users\\meryem akbaba\\Desktop\\PythonProject\\RentACar\\data\\images\\34_MEE_001.jpg",
+    "durum": "müsait"
+  },
+  {
+    "plaka": "34 T 001",
+    "marka": "Audi",
+    "model": "Q5",
+    "ucret": 2500.0,
+    "foto": "C:\\Users\\meryem akbaba\\Desktop\\PythonProject\\RentACar\\data\\images\\34_T_001.jpg",
+    "durum": "müsait"
+  }
+]

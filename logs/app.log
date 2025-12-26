@@ -1,0 +1,27 @@
+2025-12-08 21:38:22,170 [ERROR] get_future_reservations sırasında hata
+Traceback (most recent call last):
+  File "C:\Users\meryem akbaba\Desktop\PythonProject\RentACar\data_handler.py", line 319, in get_future_reservations
+    bas = datetime.strptime(h["baslangic"], "%Y-%m-%d")
+KeyError: 'baslangic'
+2025-12-08 21:38:28,995 [ERROR] get_future_reservations sırasında hata
+Traceback (most recent call last):
+  File "C:\Users\meryem akbaba\Desktop\PythonProject\RentACar\data_handler.py", line 319, in get_future_reservations
+    bas = datetime.strptime(h["baslangic"], "%Y-%m-%d")
+KeyError: 'baslangic'
+2025-12-08 23:13:38,714 [ERROR] Aynı plaka ile araç eklenmeye çalışıldı: 34 ABC 123
+2025-12-08 23:32:21,628 [ERROR] get_future_reservations sırasında hata
+Traceback (most recent call last):
+  File "C:\Users\meryem akbaba\Desktop\PythonProject\RentACar\data_handler.py", line 319, in get_future_reservations
+    bas = datetime.strptime(h["baslangic"], "%Y-%m-%d")
+KeyError: 'baslangic'
+2025-12-08 23:32:28,784 [ERROR] get_future_reservations sırasında hata
+Traceback (most recent call last):
+  File "C:\Users\meryem akbaba\Desktop\PythonProject\RentACar\data_handler.py", line 319, in get_future_reservations
+    bas = datetime.strptime(h["baslangic"], "%Y-%m-%d")
+KeyError: 'baslangic'
+2025-12-08 23:48:16,511 [ERROR] get_future_reservations sırasında hata
+Traceback (most recent call last):
+  File "C:\Users\meryem akbaba\Desktop\PythonProject\RentACar\data_handler.py", line 319, in get_future_reservations
+    bas = datetime.strptime(h["baslangic"], "%Y-%m-%d")
+KeyError: 'baslangic'
+2025-12-25 19:59:38,009 [ERROR] Aynı plaka ile araç eklenmeye çalışıldı: 34 M 001
